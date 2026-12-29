@@ -1,10 +1,16 @@
 # atlas-037-pianoforte
 
-Neural piano plugin powered by ONNX Runtime
+**Felt hammer** · Shape hammer noise and inharmonic piano strings.
+
+![Atlas 037 Felt hammer CLAP editor with Felt, Stretch, Unison and Decay controls](docs/screenshot.png)
+
+[More in Keys and strings](https://github.com/offlineartisan/gedk-atlas#keys-and-strings) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [tesserato/PianoForte](https://github.com/tesserato/PianoForte) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Neural piano plugin powered by ONNX Runtime
 
 ## Download (Linux & macOS CLAP)
 
